@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project architecture
+- Keep remote analytics access in `src/services`; UI pages consume typed query options so demo fixtures can be replaced by FastAPI without component changes.
+- Treat `VITE_DATA_SOURCE=api` as strict live mode with no silent demo fallback, so presentations never mix real and illustrative results.
